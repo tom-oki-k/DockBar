@@ -8,15 +8,21 @@
         Title="MainWindow"
 		Height="30" Width="1920"
 		Top="0"
-		WIndowStartupLocation="Manual"
+		WindowStartupLocation="Manual"
 		WindowStyle="None"
-		AllowTransparency="True"
-		background="Transparent"
+		AllowsTransparency="True"
+		Background="Transparent"
 		ResizeMode="NoResize"
 		Topmost="True"
 		ShowInTaskbar="False"
-		ShouActivate="False">
+		ShowActivated="False">
 	<Grid>
-
+		<Border Background="#FF1E1E1E" Height="30" Width="1920">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                <!-- 表示したい情報 -->
+                <!-- サウンド情報、CPU情報、メモリ情報、ネットワーク情報,(GPU情報) -->
+            </StackPanel>
+		</Border>
 	</Grid>
 </Window>
+ 
