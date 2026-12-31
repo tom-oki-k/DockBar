@@ -1,7 +1,7 @@
 ﻿namespace DockBar
 {
     partial class Form1
-    {
+    {   
         /// <summary>
         ///  Required designer variable.
         /// </summary>
@@ -34,7 +34,6 @@
             labGpu = new LinkLabel();
             labNet = new LinkLabel();
             labBt = new LinkLabel();
-            linkLabel1 = new LinkLabel();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -45,7 +44,6 @@
             flowLayoutPanel1.Controls.Add(labGpu);
             flowLayoutPanel1.Controls.Add(labNet);
             flowLayoutPanel1.Controls.Add(labBt);
-            flowLayoutPanel1.Controls.Add(linkLabel1);
             flowLayoutPanel1.Location = new Point(-1, 1);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
             flowLayoutPanel1.Size = new Size(1290, 24);
@@ -122,19 +120,6 @@
             labBt.TabStop = true;
             labBt.Text = "Bluetooth: ";
             // 
-            // linkLabel1
-            // 
-            linkLabel1.ActiveLinkColor = SystemColors.Highlight;
-            linkLabel1.ForeColor = SystemColors.WindowText;
-            linkLabel1.LinkBehavior = LinkBehavior.HoverUnderline;
-            linkLabel1.LinkColor = SystemColors.HighlightText;
-            linkLabel1.Location = new Point(571, 0);
-            linkLabel1.Name = "linkLabel1";
-            linkLabel1.Size = new Size(175, 20);
-            linkLabel1.TabIndex = 5;
-            linkLabel1.TabStop = true;
-            linkLabel1.Text = "Bluetooth: ";
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -158,6 +143,5 @@
         private LinkLabel labGpu;
         private LinkLabel labNet;
         private LinkLabel labBt;
-        private LinkLabel linkLabel1;
     }
 }
